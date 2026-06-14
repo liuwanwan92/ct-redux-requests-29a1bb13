@@ -98,9 +98,7 @@ export function useQuery<
   Data extends undefined ? GetQueryStateData<QueryCreator> | null : Data
 > & {
   load: () => Promise<{
-    data?: QueryState<
-      Data extends undefined ? GetQueryStateData<QueryCreator> : Data
-    >;
+    data?: Data extends undefined ? GetQueryStateData<QueryCreator> : Data;
     error?: any;
     isAborted?: true;
     action: any;
@@ -121,9 +119,7 @@ export function useMutation<
   suspense?: boolean;
 }): MutationState & {
   mutate: () => Promise<{
-    data?: QueryState<
-      Data extends undefined ? GetQueryStateData<MutationCreator> : Data
-    >;
+    data?: Data extends undefined ? GetQueryStateData<MutationCreator> : Data;
     error?: any;
     isAborted?: true;
     action: any;

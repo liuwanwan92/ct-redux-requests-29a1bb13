@@ -80,6 +80,17 @@ const mutation3 = useMutation({
 });
 const r2 = mutation3.mutate();
 
+// `load`/`mutate` resolve with the unwrapped DATA (matching `DispatchRequest`
+// from the core), not a `QueryState` wrapper.
+query3.load().then(response => {
+  response.data?.parsed;
+  response.isAborted;
+});
+mutation3.mutate().then(response => {
+  response.data?.title;
+  response.error;
+});
+
 function BasicQuery() {
   return (
     <Query<string>
