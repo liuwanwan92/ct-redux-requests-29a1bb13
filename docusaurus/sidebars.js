@@ -29,6 +29,7 @@ module.exports = {
     Guides: [
       'guides/actions',
       'guides/selectors',
+      'guides/real-world-list-page',
       'guides/server-side-rendering',
       'guides/usage-with-redux-saga',
       'guides/usage-with-react',

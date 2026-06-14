@@ -17,3 +17,4 @@ There are following examples currently:
 - [suspense-ssr](https://github.com/klis87/redux-requests/tree/master/examples/suspense-ssr)
 - [promise driver](https://github.com/klis87/redux-requests/tree/master/examples/promise-driver)
 - [showcase](https://github.com/klis87/redux-requests/tree/master/examples/showcase)
+- [list page](https://github.com/klis87/redux-requests/tree/master/examples/list-page)
